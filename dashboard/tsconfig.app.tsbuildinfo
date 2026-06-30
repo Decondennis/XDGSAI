@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/equitycurvechart.tsx","./src/components/kpicard.tsx","./src/components/opentradestable.tsx","./src/components/tradehistorytable.tsx","./src/lib/analytics.ts","./src/lib/api.ts"],"version":"5.9.3"}

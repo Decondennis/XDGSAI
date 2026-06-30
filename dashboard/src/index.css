@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Sora", "Segoe UI", sans-serif;
+  color: #10201e;
+  background: #f6f7f5;
+}
+
+.animate-rise {
+  opacity: 0;
+  transform: translateY(14px);
+  animation: rise-in 500ms ease forwards;
+}
+
+.animate-rise:nth-child(2) {
+  animation-delay: 60ms;
+}
+
+.animate-rise:nth-child(3) {
+  animation-delay: 110ms;
+}
+
+@keyframes rise-in {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

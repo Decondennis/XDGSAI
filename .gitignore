@@ -1,0 +1,17 @@
+.env
+.env.production
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+node_modules/
+dist/
+build/
+backups/
+htmlcov/
+.coverage
